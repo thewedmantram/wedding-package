@@ -153,6 +153,61 @@
             left: 0;
         }
 
+        /* Add-Ons & Additional Charges Layout */
+        .addon-list {
+            list-style: none;
+            counter-reset: addon-counter;
+        }
+        .addon-list li {
+            counter-increment: addon-counter;
+            position: relative;
+            padding-left: 34px;
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
+        .addon-list li::before {
+            content: counter(addon-counter) ".";
+            color: var(--primary-light);
+            font-weight: 600;
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+        .charge-card {
+            background-color: var(--bg-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin-top: 10px;
+        }
+        .charge-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+        .charge-name {
+            font-weight: 600;
+            color: var(--primary-dark);
+            font-size: 17px;
+        }
+        .charge-price {
+            font-weight: 600;
+            color: var(--primary-dark);
+            background-color: var(--white);
+            border: 1px solid var(--accent-gold);
+            border-radius: 20px;
+            padding: 2px 12px;
+            font-size: 15px;
+        }
+        .charge-card p {
+            color: var(--text-muted);
+            font-size: 15px;
+            margin: 0;
+        }
+
         /* Forms / Agreement Layout */
         .form-section {
             margin-bottom: 30px;
@@ -367,6 +422,28 @@
                 <li>If the wedding is cancelled or postponed by the client because of any reason like weather conditions, act of god & fault of 3rd party, we are not responsible in any case & the amount will not be refundable.</li>
                 <li>The photographer will not be responsible for delays or inability to perform services caused by circumstances beyond reasonable control, including natural disasters, accidents, government restrictions, or other unforeseen events.</li>
             </ul>
+        </div>
+
+        <!-- Add-Ons & Additional Charges Section -->
+        <div class="info-section">
+            <h2 class="section-title">Add-Ons</h2>
+            <ol class="addon-list">
+                <li><strong>Early Morning Coverage:</strong> Wedding shoot coverage beyond 5:00 AM including Vidai or Gruhaprabesh ceremonies will be subject to additional charges.</li>
+                <li><strong>Chaturthi Puja:</strong> Coverage of the Chaturthi Puja ceremony will incur additional charges.</li>
+                <li><strong>Drone &amp; FPV Drone Coverage:</strong> Drone and FPV drone services are not included in the standard package and will be charged separately.</li>
+                <li><strong>Additional Events:</strong> Engagement or pre-wedding and post-wedding shoots if booked separately or as additional services will incur extra charges.</li>
+                <li><strong>Additional Album Pages:</strong> Any pages added beyond the agreed album package will be charged extra.</li>
+                <li><strong>Jai Ragada Rituals:</strong> Coverage of Jai Ragada rituals will be subject to additional charges.</li>
+            </ol>
+
+            <h3 class="sub-title">Additional Charges</h3>
+            <div class="charge-card">
+                <div class="charge-header">
+                    <span class="charge-name">Same-Day Reels Editing</span>
+                    <span class="charge-price">₹20,000/-</span>
+                </div>
+                <p>Same-day reel editing and delivery will be provided at an additional cost of ₹20,000/-. This service includes priority editing and expedited delivery on the same day subject to timely availability of footage and requirements.</p>
+            </div>
         </div>
 
         <!-- FAQ Section -->
